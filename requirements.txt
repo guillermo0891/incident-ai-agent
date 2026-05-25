@@ -1,0 +1,13 @@
+pandas>=1.5
+numpy
+scikit-learn
+sentence-transformers
+bertopic
+spacy>=3.4
+es_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.5.0/es_core_news_sm-3.5.0-py3-none-any.whl
+plotly
+fastapi
+uvicorn[standard]
+streamlit
+pytest
+flake8

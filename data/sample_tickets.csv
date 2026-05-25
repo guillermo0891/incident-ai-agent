@@ -1,0 +1,5 @@
+id,fecha,fecha_cierre,titulo,descripcion,categoria,prioridad,estado,agente,sistema_afectado
+1,2026-04-01T09:12:00,2026-04-01T11:40:00,Fallo login,Usuario no puede iniciar sesión,auth,alta,cerrado,soporte,Portal
+2,2026-04-02T14:10:00,2026-04-03T08:30:00,Latencia API,API responde lentamente en picos,network,media,en_progreso,ops,API-Gateway
+3,2026-04-05T08:50:00,2026-04-05T12:00:00,Error DB,Consultas timeout en BD,db,alta,cerrado,dbteam,Postgres
+4,2026-04-10T16:00:00,,Mensaje perdido,No ha llegado notificación a usuario,app,baja,abierto,dev,Notification-Service

@@ -1,0 +1,1001 @@
+id,fecha,fecha_cierre,titulo,descripcion,categoria,prioridad,estado,agente,sistema_afectado
+1,2026-04-11T19:25:12,2026-04-14T18:25:12,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,infra,Mobile-App
+2,2026-04-09T10:34:55,2026-04-09T19:34:55,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,soporte,Mobile-App
+3,2026-04-20T07:19:31,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,soporte,API-Gateway
+4,2026-05-12T00:45:46,2026-05-13T16:45:46,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,dbteam,Postgres
+5,2026-05-29T14:47:01,2026-05-30T02:47:01,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dev,Portal
+6,2026-05-24T14:20:52,2026-05-31T07:20:52,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,soporte,Auth-Service
+7,2026-04-23T03:02:29,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,dev,Auth-Service
+8,2026-05-06T10:07:14,2026-05-10T05:07:14,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,soporte,Mobile-App
+9,2026-04-17T14:46:55,2026-04-20T05:46:55,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,infra,Auth-Service
+10,2026-05-25T01:47:13,2026-05-28T13:47:13,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,dbteam,Notification-Service
+11,2026-04-26T23:52:53,2026-05-03T01:52:53,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,infra,Notification-Service
+12,2026-04-14T20:54:53,2026-04-17T12:54:53,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,sec,Notification-Service
+13,2026-05-06T03:30:46,2026-05-07T15:30:46,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,abierto,soporte,API-Gateway
+14,2026-05-31T22:03:18,2026-06-05T11:03:18,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,dev,Mobile-App
+15,2026-04-25T09:50:14,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,abierto,sec,Postgres
+16,2026-05-04T00:39:58,2026-05-08T16:39:58,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,infra,Postgres
+17,2026-05-19T14:27:00,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,infra,Mobile-App
+18,2026-05-30T03:00:12,2026-06-03T03:00:12,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,sec,Portal
+19,2026-05-29T03:38:31,2026-05-29T08:38:31,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,dbteam,API-Gateway
+20,2026-04-06T14:58:31,2026-04-12T16:58:31,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,sec,API-Gateway
+21,2026-04-13T11:10:25,2026-04-19T08:10:25,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,ops,Mobile-App
+22,2026-04-20T12:42:57,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,soporte,API-Gateway
+23,2026-04-22T19:34:57,2026-04-23T01:34:57,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,infra,Auth-Service
+24,2026-04-06T17:11:08,2026-04-07T02:11:08,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,infra,Notification-Service
+25,2026-04-21T19:12:28,2026-04-27T22:12:28,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,dev,API-Gateway
+26,2026-04-10T03:47:42,2026-04-14T18:47:42,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,Auth-Service
+27,2026-04-10T13:19:48,2026-04-14T04:19:48,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,dev,API-Gateway
+28,2026-05-11T23:03:19,2026-05-16T22:03:19,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,sec,Portal
+29,2026-04-05T21:52:45,2026-04-11T16:52:45,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,crítica,cerrado,ops,API-Gateway
+30,2026-05-10T11:00:48,2026-05-12T18:00:48,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,abierto,soporte,Notification-Service
+31,2026-04-26T17:58:04,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,infra,Mobile-App
+32,2026-05-18T06:01:35,2026-05-21T10:01:35,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,infra,Postgres
+33,2026-04-06T13:12:17,2026-04-11T16:12:17,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,ops,Portal
+34,2026-05-28T18:31:56,2026-05-31T07:31:56,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,sec,Mobile-App
+35,2026-04-04T20:36:17,2026-04-09T08:36:17,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,en_progreso,infra,Postgres
+36,2026-04-24T04:10:42,2026-04-25T14:10:42,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,soporte,Portal
+37,2026-05-15T11:52:57,2026-05-21T12:52:57,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,ops,Postgres
+38,2026-04-07T16:17:43,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,infra,Postgres
+39,2026-05-30T09:18:44,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,infra,Portal
+40,2026-04-14T00:55:15,2026-04-15T04:55:15,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,infra,Postgres
+41,2026-04-20T18:24:58,2026-04-23T14:24:58,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,soporte,Portal
+42,2026-05-12T03:00:11,,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,dbteam,API-Gateway
+43,2026-05-13T21:33:04,2026-05-18T11:33:04,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,infra,API-Gateway
+44,2026-05-23T23:19:03,2026-05-27T22:19:03,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,dbteam,Portal
+45,2026-05-05T17:45:21,2026-05-08T09:45:21,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dev,Mobile-App
+46,2026-04-16T00:08:07,,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,crítica,cerrado,dev,Portal
+47,2026-04-18T09:56:26,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,ops,Postgres
+48,2026-04-16T10:57:28,,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,ops,API-Gateway
+49,2026-05-15T16:35:03,2026-05-18T03:35:03,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dbteam,Portal
+50,2026-04-28T02:24:30,2026-05-03T13:24:30,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,abierto,dbteam,API-Gateway
+51,2026-05-27T08:52:19,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,infra,Postgres
+52,2026-05-13T08:52:17,2026-05-18T19:52:17,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,abierto,soporte,Auth-Service
+53,2026-05-13T08:05:15,2026-05-19T02:05:15,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,infra,Postgres
+54,2026-05-31T12:03:26,2026-06-01T20:03:26,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dbteam,Notification-Service
+55,2026-04-29T16:55:35,2026-05-01T18:55:35,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,sec,Mobile-App
+56,2026-04-30T05:15:50,2026-04-30T06:15:50,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,sec,Auth-Service
+57,2026-05-02T06:53:42,2026-05-07T00:53:42,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,infra,API-Gateway
+58,2026-04-09T05:35:16,2026-04-16T00:35:16,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,ops,Auth-Service
+59,2026-05-01T03:19:47,2026-05-03T06:19:47,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,sec,Portal
+60,2026-05-15T05:11:47,2026-05-21T23:11:47,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,dev,API-Gateway
+61,2026-04-15T07:51:58,2026-04-15T09:51:58,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,en_progreso,infra,Mobile-App
+62,2026-05-16T02:28:46,2026-05-18T18:28:46,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,infra,Mobile-App
+63,2026-05-25T06:23:25,2026-05-30T00:23:25,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,ops,Auth-Service
+64,2026-05-17T02:04:17,2026-05-19T18:04:17,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,infra,API-Gateway
+65,2026-04-27T15:51:30,2026-04-30T17:51:30,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,soporte,API-Gateway
+66,2026-04-15T15:27:39,2026-04-17T07:27:39,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,sec,Notification-Service
+67,2026-05-11T08:49:27,2026-05-15T20:49:27,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,dev,Notification-Service
+68,2026-04-01T13:44:19,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,dev,Mobile-App
+69,2026-05-24T00:34:49,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,soporte,Notification-Service
+70,2026-05-03T15:14:18,2026-05-07T23:14:18,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,sec,Mobile-App
+71,2026-04-03T14:50:10,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,dev,API-Gateway
+72,2026-04-05T21:10:18,2026-04-09T09:10:18,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,dev,Postgres
+73,2026-05-11T22:19:02,2026-05-12T19:19:02,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,abierto,dbteam,API-Gateway
+74,2026-04-07T15:53:32,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,ops,Portal
+75,2026-05-31T07:49:01,2026-06-01T16:49:01,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,en_progreso,infra,Postgres
+76,2026-05-06T19:35:17,2026-05-13T07:35:17,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,abierto,dbteam,Portal
+77,2026-05-27T04:25:59,2026-05-30T12:25:59,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,soporte,Mobile-App
+78,2026-05-31T21:34:50,2026-06-04T03:34:50,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,soporte,Postgres
+79,2026-05-22T17:23:11,2026-05-26T16:23:11,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,dev,Portal
+80,2026-05-13T02:10:57,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,infra,Mobile-App
+81,2026-04-27T05:20:15,2026-05-02T23:20:15,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,sec,Postgres
+82,2026-05-02T07:01:26,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,dev,Mobile-App
+83,2026-05-30T06:10:33,2026-06-02T21:10:33,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,abierto,ops,Postgres
+84,2026-04-26T02:00:17,2026-05-02T11:00:17,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,ops,Portal
+85,2026-04-24T10:24:01,,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dev,Notification-Service
+86,2026-04-02T16:10:46,2026-04-05T01:10:46,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,dev,Mobile-App
+87,2026-05-22T13:08:15,2026-05-28T10:08:15,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,dbteam,API-Gateway
+88,2026-04-12T17:08:54,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,infra,API-Gateway
+89,2026-04-19T14:19:22,2026-04-24T18:19:22,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,crítica,cerrado,dbteam,API-Gateway
+90,2026-05-06T00:54:49,2026-05-06T04:54:49,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,sec,Postgres
+91,2026-04-13T06:15:09,2026-04-18T12:15:09,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,en_progreso,dev,Postgres
+92,2026-04-18T21:35:54,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,dev,Portal
+93,2026-05-27T00:33:24,2026-05-27T14:33:24,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,soporte,API-Gateway
+94,2026-04-12T12:00:43,2026-04-16T23:00:43,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,dev,Postgres
+95,2026-05-28T03:21:46,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,ops,Auth-Service
+96,2026-04-21T11:43:27,2026-04-22T08:43:27,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,soporte,Notification-Service
+97,2026-05-14T17:44:58,2026-05-19T18:44:58,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,infra,Notification-Service
+98,2026-04-07T21:51:39,2026-04-10T17:51:39,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,infra,API-Gateway
+99,2026-04-26T18:58:06,,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,infra,Mobile-App
+100,2026-04-29T00:30:41,2026-05-04T00:30:41,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,sec,Mobile-App
+101,2026-05-18T22:37:34,2026-05-25T08:37:34,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,soporte,Portal
+102,2026-04-23T05:25:57,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,crítica,cerrado,dbteam,Mobile-App
+103,2026-04-04T21:44:47,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dbteam,API-Gateway
+104,2026-05-27T19:55:00,2026-06-02T01:55:00,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,infra,Portal
+105,2026-04-16T14:44:56,2026-04-21T21:44:56,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,dev,Portal
+106,2026-05-01T12:52:41,2026-05-02T18:52:41,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,soporte,Auth-Service
+107,2026-05-23T16:20:04,2026-05-24T06:20:04,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dev,Portal
+108,2026-04-20T18:19:30,2026-04-22T04:19:30,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,en_progreso,soporte,Auth-Service
+109,2026-05-30T02:46:25,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,dev,Portal
+110,2026-04-22T19:35:25,,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,ops,Notification-Service
+111,2026-04-29T08:05:12,2026-05-02T06:05:12,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,crítica,en_progreso,sec,API-Gateway
+112,2026-05-08T05:49:12,2026-05-14T15:49:12,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,dev,Postgres
+113,2026-05-20T07:06:52,2026-05-20T08:06:52,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,infra,Notification-Service
+114,2026-04-15T10:15:08,2026-04-20T14:15:08,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,dev,Postgres
+115,2026-04-19T07:35:30,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,soporte,Postgres
+116,2026-05-16T22:06:52,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,infra,API-Gateway
+117,2026-05-19T02:11:57,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,dev,Portal
+118,2026-05-22T01:33:17,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,ops,Portal
+119,2026-05-16T13:59:32,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,soporte,Postgres
+120,2026-05-22T19:25:48,2026-05-26T05:25:48,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,abierto,soporte,API-Gateway
+121,2026-04-28T21:38:29,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,infra,Auth-Service
+122,2026-04-10T18:11:55,2026-04-13T23:11:55,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,dbteam,Postgres
+123,2026-05-12T19:34:22,2026-05-18T11:34:22,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,dev,Mobile-App
+124,2026-04-24T09:10:26,2026-04-30T15:10:26,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dbteam,Auth-Service
+125,2026-04-01T21:53:51,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,abierto,dev,Postgres
+126,2026-05-28T01:08:28,2026-06-01T14:08:28,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,dev,Notification-Service
+127,2026-04-11T08:31:12,2026-04-17T11:31:12,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,crítica,en_progreso,infra,Notification-Service
+128,2026-04-27T15:35:08,2026-04-28T04:35:08,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,ops,Mobile-App
+129,2026-05-05T04:58:02,2026-05-07T05:58:02,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,infra,Auth-Service
+130,2026-04-14T06:43:07,2026-04-20T23:43:07,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,sec,Postgres
+131,2026-04-13T18:12:42,2026-04-16T22:12:42,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,sec,Postgres
+132,2026-05-22T12:58:32,2026-05-25T10:58:32,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dev,Postgres
+133,2026-05-03T21:15:49,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,infra,Auth-Service
+134,2026-05-09T14:02:09,,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,dbteam,Mobile-App
+135,2026-04-12T23:58:57,2026-04-15T19:58:57,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,soporte,Auth-Service
+136,2026-04-23T16:50:40,2026-04-30T07:50:40,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,soporte,Auth-Service
+137,2026-05-16T01:49:18,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,soporte,Postgres
+138,2026-05-18T19:53:54,2026-05-21T08:53:54,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,infra,Auth-Service
+139,2026-05-23T10:44:23,2026-05-25T02:44:23,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,dbteam,Portal
+140,2026-05-06T23:23:50,2026-05-11T17:23:50,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,sec,Auth-Service
+141,2026-05-05T19:46:14,2026-05-08T18:46:14,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,soporte,Auth-Service
+142,2026-04-21T14:14:32,2026-04-27T23:14:32,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,ops,Mobile-App
+143,2026-04-20T22:09:49,2026-04-26T20:09:49,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,en_progreso,ops,Mobile-App
+144,2026-04-01T06:36:26,2026-04-02T20:36:26,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,abierto,soporte,API-Gateway
+145,2026-04-02T10:37:37,2026-04-04T23:37:37,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,ops,Auth-Service
+146,2026-05-11T20:54:33,2026-05-12T13:54:33,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,soporte,Notification-Service
+147,2026-05-19T22:01:45,2026-05-26T12:01:45,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,soporte,Notification-Service
+148,2026-05-09T23:50:09,2026-05-11T03:50:09,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,sec,API-Gateway
+149,2026-04-07T09:03:02,2026-04-14T01:03:02,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dbteam,Notification-Service
+150,2026-05-20T02:01:09,2026-05-21T04:01:09,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,sec,Auth-Service
+151,2026-04-21T21:02:24,2026-04-24T08:02:24,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,en_progreso,infra,Portal
+152,2026-05-01T08:17:25,2026-05-04T02:17:25,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,soporte,Portal
+153,2026-04-10T01:14:30,2026-04-14T01:14:30,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,sec,Mobile-App
+154,2026-05-03T00:07:50,2026-05-07T10:07:50,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,dbteam,Mobile-App
+155,2026-05-01T08:03:31,2026-05-07T12:03:31,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,soporte,Postgres
+156,2026-05-25T00:11:33,2026-05-28T00:11:33,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,sec,Mobile-App
+157,2026-05-25T01:17:51,2026-05-27T22:17:51,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,dbteam,Postgres
+158,2026-04-01T14:13:39,2026-04-03T03:13:39,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,soporte,Portal
+159,2026-05-22T12:06:51,2026-05-27T00:06:51,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,dbteam,Mobile-App
+160,2026-05-28T21:18:07,2026-05-29T11:18:07,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,abierto,soporte,Postgres
+161,2026-05-14T00:31:41,2026-05-19T05:31:41,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,sec,Portal
+162,2026-05-04T12:18:39,2026-05-07T13:18:39,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,ops,Notification-Service
+163,2026-05-29T04:31:42,2026-05-31T09:31:42,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,dbteam,Postgres
+164,2026-04-12T15:35:01,2026-04-17T06:35:01,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,sec,Mobile-App
+165,2026-05-05T09:16:09,2026-05-05T20:16:09,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,abierto,dbteam,Mobile-App
+166,2026-05-12T16:18:17,2026-05-19T12:18:17,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,dbteam,API-Gateway
+167,2026-05-31T00:20:10,2026-06-03T21:20:10,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,sec,Notification-Service
+168,2026-05-21T20:55:16,2026-05-25T04:55:16,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,soporte,Mobile-App
+169,2026-04-12T01:42:04,2026-04-14T03:42:04,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,infra,API-Gateway
+170,2026-04-23T22:32:46,2026-04-26T16:32:46,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,infra,Portal
+171,2026-04-18T04:46:49,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,sec,Notification-Service
+172,2026-05-25T19:21:40,2026-06-01T11:21:40,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,dev,Auth-Service
+173,2026-04-30T09:37:21,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,abierto,dev,Notification-Service
+174,2026-04-04T15:37:52,2026-04-07T17:37:52,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,dev,Mobile-App
+175,2026-05-24T19:39:02,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,infra,API-Gateway
+176,2026-05-02T05:12:41,2026-05-07T14:12:41,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dbteam,Auth-Service
+177,2026-04-09T04:30:04,2026-04-11T01:30:04,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,sec,Mobile-App
+178,2026-05-30T04:56:58,2026-06-03T04:56:58,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,sec,Portal
+179,2026-05-03T11:47:22,2026-05-04T12:47:22,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,infra,Mobile-App
+180,2026-04-15T14:23:42,2026-04-21T20:23:42,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,en_progreso,infra,Auth-Service
+181,2026-05-09T01:19:41,2026-05-09T23:19:41,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,ops,Auth-Service
+182,2026-05-22T02:35:07,2026-05-26T15:35:07,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,ops,Postgres
+183,2026-05-18T05:05:36,2026-05-19T17:05:36,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,sec,Mobile-App
+184,2026-05-22T02:54:27,2026-05-25T17:54:27,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,abierto,ops,Auth-Service
+185,2026-05-31T15:45:02,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,infra,API-Gateway
+186,2026-05-14T03:03:28,2026-05-18T22:03:28,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,dev,API-Gateway
+187,2026-05-06T17:07:53,2026-05-12T20:07:53,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,sec,Mobile-App
+188,2026-05-11T15:33:01,,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,abierto,dbteam,Portal
+189,2026-05-17T15:51:26,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,soporte,Postgres
+190,2026-04-09T03:26:35,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,abierto,dev,Portal
+191,2026-04-22T13:23:09,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,dbteam,API-Gateway
+192,2026-05-08T11:49:56,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,infra,Auth-Service
+193,2026-05-03T13:16:59,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,infra,API-Gateway
+194,2026-05-16T13:06:20,2026-05-16T15:06:20,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,sec,Auth-Service
+195,2026-05-30T02:47:36,2026-05-31T07:47:36,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,ops,Notification-Service
+196,2026-05-31T11:15:13,2026-06-01T16:15:13,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,abierto,sec,Mobile-App
+197,2026-04-24T11:45:24,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,sec,Notification-Service
+198,2026-04-19T04:28:22,2026-04-20T02:28:22,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,Mobile-App
+199,2026-05-24T19:16:03,2026-05-29T20:16:03,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,crítica,en_progreso,soporte,Postgres
+200,2026-04-07T13:25:30,2026-04-14T06:25:30,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,dbteam,Auth-Service
+201,2026-04-17T23:59:14,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,crítica,en_progreso,ops,API-Gateway
+202,2026-04-07T03:02:05,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,ops,Portal
+203,2026-05-01T15:23:29,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,crítica,cerrado,dbteam,Portal
+204,2026-04-19T13:18:11,2026-04-20T02:18:11,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dev,Notification-Service
+205,2026-05-13T16:39:38,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,crítica,en_progreso,dev,Postgres
+206,2026-05-21T10:00:01,2026-05-22T08:00:01,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,ops,Mobile-App
+207,2026-04-29T12:31:31,2026-04-30T09:31:31,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,dev,API-Gateway
+208,2026-05-14T02:22:53,2026-05-14T13:22:53,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,infra,Portal
+209,2026-04-08T06:51:30,2026-04-12T14:51:30,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,crítica,abierto,sec,Auth-Service
+210,2026-05-13T13:01:00,2026-05-14T07:01:00,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,soporte,Mobile-App
+211,2026-04-15T21:32:12,2026-04-19T20:32:12,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,sec,Postgres
+212,2026-05-09T15:29:11,2026-05-12T15:29:11,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,sec,Notification-Service
+213,2026-05-25T12:47:32,2026-05-28T07:47:32,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,infra,Notification-Service
+214,2026-04-20T10:26:57,2026-04-21T05:26:57,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,en_progreso,soporte,Auth-Service
+215,2026-05-02T00:41:36,2026-05-02T17:41:36,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,infra,Auth-Service
+216,2026-04-17T21:39:41,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,ops,API-Gateway
+217,2026-05-18T23:09:16,2026-05-24T21:09:16,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,ops,Mobile-App
+218,2026-04-09T08:53:47,2026-04-13T14:53:47,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,sec,Portal
+219,2026-04-13T04:01:57,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dbteam,API-Gateway
+220,2026-05-24T12:37:48,2026-05-26T11:37:48,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,soporte,Portal
+221,2026-05-21T07:15:55,2026-05-23T02:15:55,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,en_progreso,sec,Postgres
+222,2026-04-08T15:45:24,2026-04-15T10:45:24,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,sec,Portal
+223,2026-05-19T19:04:49,2026-05-26T03:04:49,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,Postgres
+224,2026-05-25T17:19:30,2026-05-26T01:19:30,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,dbteam,Auth-Service
+225,2026-04-21T11:13:08,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dbteam,Auth-Service
+226,2026-04-30T07:55:49,2026-05-04T15:55:49,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,dev,Notification-Service
+227,2026-05-18T00:23:12,2026-05-21T16:23:12,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,infra,Postgres
+228,2026-05-09T17:04:37,2026-05-13T16:04:37,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,dbteam,Notification-Service
+229,2026-04-25T01:41:34,2026-04-25T14:41:34,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,en_progreso,ops,Postgres
+230,2026-05-27T02:06:30,,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dev,Postgres
+231,2026-05-19T06:57:24,2026-05-23T11:57:24,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,crítica,en_progreso,dbteam,Portal
+232,2026-04-05T21:46:03,2026-04-12T06:46:03,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,soporte,Notification-Service
+233,2026-04-14T00:05:27,,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,en_progreso,dev,Portal
+234,2026-05-26T08:51:09,2026-05-30T05:51:09,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,Postgres
+235,2026-05-31T12:15:29,2026-06-01T19:15:29,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,dbteam,Mobile-App
+236,2026-05-06T11:55:28,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,abierto,ops,Auth-Service
+237,2026-05-03T08:02:27,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,ops,Postgres
+238,2026-05-30T12:33:08,2026-06-03T17:33:08,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,sec,Mobile-App
+239,2026-05-18T13:25:31,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,en_progreso,infra,Portal
+240,2026-05-11T10:36:33,2026-05-18T04:36:33,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,sec,Mobile-App
+241,2026-04-23T02:12:50,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,Notification-Service
+242,2026-04-15T08:20:32,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,ops,Portal
+243,2026-05-13T19:41:39,2026-05-15T10:41:39,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dev,Auth-Service
+244,2026-04-07T01:07:33,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,dev,Mobile-App
+245,2026-05-07T14:03:55,2026-05-09T11:03:55,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,infra,Auth-Service
+246,2026-04-26T16:00:30,2026-04-28T18:00:30,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dbteam,Postgres
+247,2026-04-21T02:59:32,2026-04-26T08:59:32,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,infra,Postgres
+248,2026-04-28T22:35:52,2026-05-04T18:35:52,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,ops,Postgres
+249,2026-04-05T02:01:19,2026-04-05T23:01:19,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,ops,API-Gateway
+250,2026-05-23T06:58:39,2026-05-29T06:58:39,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,sec,API-Gateway
+251,2026-04-24T12:58:05,2026-04-30T04:58:05,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,infra,Notification-Service
+252,2026-04-10T18:17:11,2026-04-12T06:17:11,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,dev,Notification-Service
+253,2026-04-20T08:45:57,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,soporte,Auth-Service
+254,2026-05-26T17:49:39,2026-05-27T03:49:39,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,abierto,soporte,Notification-Service
+255,2026-05-19T02:19:41,2026-05-22T05:19:41,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,dbteam,Postgres
+256,2026-05-15T02:42:36,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,abierto,sec,Notification-Service
+257,2026-04-27T11:45:23,2026-04-28T16:45:23,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,infra,API-Gateway
+258,2026-04-02T08:49:06,,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,ops,Mobile-App
+259,2026-05-10T08:51:39,,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,ops,API-Gateway
+260,2026-05-17T08:32:55,2026-05-20T00:32:55,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,dbteam,Postgres
+261,2026-04-30T07:35:05,2026-05-06T10:35:05,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,soporte,Auth-Service
+262,2026-04-12T11:29:01,2026-04-14T04:29:01,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dbteam,Postgres
+263,2026-05-30T16:10:51,2026-06-01T03:10:51,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dbteam,Notification-Service
+264,2026-05-24T07:48:32,,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,sec,Portal
+265,2026-05-22T00:31:09,2026-05-25T21:31:09,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,sec,API-Gateway
+266,2026-05-26T14:29:29,2026-05-28T09:29:29,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,sec,Notification-Service
+267,2026-04-09T19:54:33,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dev,Mobile-App
+268,2026-04-06T14:32:11,2026-04-09T21:32:11,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,infra,API-Gateway
+269,2026-05-27T03:33:46,2026-05-31T16:33:46,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,abierto,soporte,Notification-Service
+270,2026-04-04T01:56:51,2026-04-06T00:56:51,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,infra,Notification-Service
+271,2026-05-07T08:33:25,,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,dev,Portal
+272,2026-05-23T08:39:38,2026-05-27T02:39:38,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,crítica,en_progreso,ops,Auth-Service
+273,2026-04-22T14:54:20,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,crítica,en_progreso,infra,Mobile-App
+274,2026-05-12T04:17:23,2026-05-14T15:17:23,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,infra,Portal
+275,2026-04-04T03:04:18,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,sec,Portal
+276,2026-05-14T08:16:59,2026-05-14T21:16:59,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,ops,Portal
+277,2026-04-14T14:32:22,2026-04-17T17:32:22,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dbteam,API-Gateway
+278,2026-04-30T07:09:43,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,sec,Mobile-App
+279,2026-04-18T00:05:23,2026-04-22T14:05:23,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,infra,Auth-Service
+280,2026-05-08T00:09:16,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,ops,Mobile-App
+281,2026-05-16T23:22:43,2026-05-19T09:22:43,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,sec,Notification-Service
+282,2026-05-11T10:32:01,2026-05-12T21:32:01,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,soporte,Notification-Service
+283,2026-05-07T00:40:23,2026-05-09T01:40:23,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,soporte,Portal
+284,2026-04-19T06:27:08,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,dbteam,Postgres
+285,2026-04-02T11:43:48,2026-04-04T12:43:48,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,ops,Auth-Service
+286,2026-05-29T16:21:27,,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dev,Notification-Service
+287,2026-05-22T19:29:41,2026-05-26T02:29:41,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,soporte,Auth-Service
+288,2026-05-16T13:59:31,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,sec,API-Gateway
+289,2026-04-15T04:01:28,2026-04-21T02:01:28,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,abierto,ops,Notification-Service
+290,2026-05-26T07:42:20,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,infra,Auth-Service
+291,2026-05-18T15:10:14,2026-05-22T10:10:14,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,sec,Auth-Service
+292,2026-04-06T16:51:20,2026-04-07T12:51:20,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,en_progreso,infra,API-Gateway
+293,2026-04-07T14:22:36,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,en_progreso,sec,Auth-Service
+294,2026-05-30T20:35:39,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dev,Portal
+295,2026-04-02T14:58:29,2026-04-05T13:58:29,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,infra,Notification-Service
+296,2026-04-18T09:43:19,2026-04-19T10:43:19,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,dbteam,Postgres
+297,2026-04-26T22:54:42,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,crítica,en_progreso,ops,Auth-Service
+298,2026-04-22T22:17:07,2026-04-23T19:17:07,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,sec,Notification-Service
+299,2026-04-06T10:45:26,2026-04-08T06:45:26,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,dbteam,Mobile-App
+300,2026-04-10T06:12:33,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,sec,Notification-Service
+301,2026-04-27T07:41:50,2026-04-28T03:41:50,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,soporte,API-Gateway
+302,2026-05-01T12:48:08,2026-05-03T18:48:08,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,dev,Portal
+303,2026-04-30T01:21:56,2026-05-02T15:21:56,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,dev,Auth-Service
+304,2026-04-14T14:06:30,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,soporte,Portal
+305,2026-05-13T10:29:22,2026-05-14T06:29:22,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,crítica,en_progreso,infra,Postgres
+306,2026-05-14T17:51:28,2026-05-18T13:51:28,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,infra,Notification-Service
+307,2026-04-09T07:40:54,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,abierto,ops,Notification-Service
+308,2026-04-15T23:29:28,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,dbteam,Notification-Service
+309,2026-05-05T22:40:06,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,sec,Mobile-App
+310,2026-05-20T18:04:25,2026-05-21T01:04:25,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,dbteam,Notification-Service
+311,2026-04-02T04:45:20,2026-04-06T08:45:20,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,ops,Mobile-App
+312,2026-05-21T14:15:41,2026-05-25T16:15:41,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,ops,Portal
+313,2026-04-17T05:37:17,2026-04-21T17:37:17,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,en_progreso,ops,Auth-Service
+314,2026-05-31T16:26:02,2026-06-07T06:26:02,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,dev,Postgres
+315,2026-05-31T05:09:09,2026-06-03T18:09:09,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,infra,Mobile-App
+316,2026-04-14T05:11:34,2026-04-20T16:11:34,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,dev,Postgres
+317,2026-04-29T07:07:24,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,crítica,cerrado,dbteam,Notification-Service
+318,2026-04-28T05:08:48,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,sec,Mobile-App
+319,2026-04-18T11:15:38,2026-04-24T08:15:38,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,dbteam,Auth-Service
+320,2026-04-07T17:09:04,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,abierto,dbteam,API-Gateway
+321,2026-04-25T12:47:27,2026-04-30T01:47:27,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dev,Mobile-App
+322,2026-05-09T21:56:36,2026-05-14T09:56:36,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,sec,Mobile-App
+323,2026-04-09T06:01:20,2026-04-11T22:01:20,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,sec,Auth-Service
+324,2026-05-09T19:10:36,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,ops,Mobile-App
+325,2026-05-21T08:53:11,2026-05-27T12:53:11,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,infra,Mobile-App
+326,2026-05-19T14:10:11,2026-05-19T21:10:11,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,soporte,Portal
+327,2026-04-14T18:07:37,2026-04-18T10:07:37,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,en_progreso,soporte,Notification-Service
+328,2026-05-14T22:16:42,2026-05-18T03:16:42,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,soporte,Auth-Service
+329,2026-04-16T22:58:22,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dbteam,Mobile-App
+330,2026-05-12T09:30:45,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,abierto,infra,Notification-Service
+331,2026-05-09T09:46:25,2026-05-15T23:46:25,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,infra,API-Gateway
+332,2026-04-20T23:30:45,2026-04-21T16:30:45,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,dbteam,Postgres
+333,2026-04-20T03:12:58,2026-04-22T23:12:58,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,sec,Notification-Service
+334,2026-05-30T08:27:06,2026-05-31T14:27:06,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,infra,Auth-Service
+335,2026-04-29T21:05:48,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,ops,Postgres
+336,2026-04-12T08:30:38,2026-04-13T21:30:38,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,dev,Notification-Service
+337,2026-04-19T00:50:14,2026-04-24T18:50:14,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,ops,API-Gateway
+338,2026-05-01T13:01:28,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,dev,API-Gateway
+339,2026-04-19T22:40:56,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,infra,Notification-Service
+340,2026-05-18T10:45:08,2026-05-24T11:45:08,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,sec,Postgres
+341,2026-04-17T07:57:19,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,soporte,Postgres
+342,2026-05-23T17:31:44,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,en_progreso,ops,Notification-Service
+343,2026-04-10T22:38:51,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dev,Postgres
+344,2026-05-04T20:14:35,,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,abierto,ops,API-Gateway
+345,2026-05-28T01:57:43,2026-06-03T14:57:43,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,ops,API-Gateway
+346,2026-04-06T18:18:49,2026-04-12T11:18:49,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,dbteam,Mobile-App
+347,2026-04-26T22:57:16,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,dev,Portal
+348,2026-04-27T22:12:38,,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,ops,Auth-Service
+349,2026-05-09T03:03:32,2026-05-15T07:03:32,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,soporte,Auth-Service
+350,2026-04-10T00:55:35,2026-04-13T00:55:35,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,sec,Portal
+351,2026-04-10T01:02:08,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,dev,API-Gateway
+352,2026-05-12T17:08:27,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,sec,Mobile-App
+353,2026-04-13T16:18:23,2026-04-18T21:18:23,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,soporte,Portal
+354,2026-05-31T19:06:14,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,dev,Notification-Service
+355,2026-04-01T01:34:30,,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,crítica,cerrado,infra,Postgres
+356,2026-04-16T10:26:39,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,dbteam,Auth-Service
+357,2026-04-17T01:42:05,2026-04-23T18:42:05,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,abierto,soporte,Portal
+358,2026-04-21T17:18:26,2026-04-23T03:18:26,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,soporte,Auth-Service
+359,2026-05-04T08:35:08,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,ops,Notification-Service
+360,2026-04-09T16:09:23,,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,ops,Notification-Service
+361,2026-04-13T22:15:11,2026-04-15T11:15:11,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,abierto,dbteam,Auth-Service
+362,2026-04-21T16:27:18,2026-04-23T07:27:18,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,abierto,soporte,API-Gateway
+363,2026-04-12T22:58:37,2026-04-17T01:58:37,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,dbteam,Auth-Service
+364,2026-04-09T04:18:49,2026-04-15T14:18:49,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,infra,Postgres
+365,2026-04-20T22:43:23,2026-04-26T09:43:23,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,ops,Notification-Service
+366,2026-05-08T11:10:42,2026-05-13T19:10:42,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dbteam,Postgres
+367,2026-04-13T19:32:32,2026-04-19T21:32:32,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,abierto,dev,Portal
+368,2026-04-02T14:53:20,2026-04-02T18:53:20,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,dev,Mobile-App
+369,2026-04-28T19:33:53,2026-05-04T04:33:53,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,infra,Mobile-App
+370,2026-05-23T04:49:40,2026-05-26T04:49:40,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,ops,Mobile-App
+371,2026-05-02T17:23:00,2026-05-09T12:23:00,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,ops,Portal
+372,2026-04-24T17:40:44,2026-04-29T09:40:44,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,abierto,infra,Auth-Service
+373,2026-04-18T01:17:04,2026-04-19T13:17:04,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,sec,Mobile-App
+374,2026-04-26T04:05:21,2026-04-27T13:05:21,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,soporte,Postgres
+375,2026-05-12T16:23:55,2026-05-13T09:23:55,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,Notification-Service
+376,2026-05-26T00:56:25,2026-05-27T17:56:25,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,soporte,API-Gateway
+377,2026-05-20T09:38:52,2026-05-20T13:38:52,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,ops,API-Gateway
+378,2026-04-04T10:24:11,2026-04-11T10:24:11,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,infra,Postgres
+379,2026-04-27T08:04:36,,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,soporte,API-Gateway
+380,2026-04-22T16:03:31,,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,dbteam,Postgres
+381,2026-05-02T18:39:59,2026-05-07T15:39:59,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,dbteam,Auth-Service
+382,2026-05-31T11:02:13,2026-06-04T10:02:13,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,crítica,cerrado,infra,Mobile-App
+383,2026-04-24T19:11:13,2026-04-29T04:11:13,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,infra,Portal
+384,2026-05-03T12:38:49,2026-05-07T13:38:49,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,ops,Notification-Service
+385,2026-05-18T18:30:37,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,sec,Notification-Service
+386,2026-05-07T03:58:09,2026-05-08T01:58:09,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,dev,Portal
+387,2026-05-28T11:13:01,2026-06-02T03:13:01,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,dbteam,Notification-Service
+388,2026-05-02T16:13:16,2026-05-05T14:13:16,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,abierto,sec,Portal
+389,2026-04-16T02:07:58,2026-04-20T22:07:58,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,ops,Notification-Service
+390,2026-04-30T22:24:32,2026-05-02T05:24:32,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,infra,Auth-Service
+391,2026-05-29T13:47:48,2026-06-02T01:47:48,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dev,Mobile-App
+392,2026-04-05T18:03:47,2026-04-08T13:03:47,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,dev,Mobile-App
+393,2026-05-24T09:52:28,2026-05-29T08:52:28,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,ops,API-Gateway
+394,2026-04-20T05:41:00,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,soporte,Portal
+395,2026-04-07T06:13:50,2026-04-14T04:13:50,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,dbteam,Portal
+396,2026-04-05T03:29:22,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,infra,Notification-Service
+397,2026-05-19T04:03:29,2026-05-23T18:03:29,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,dbteam,Notification-Service
+398,2026-04-15T10:20:10,2026-04-22T01:20:10,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,sec,Notification-Service
+399,2026-04-06T22:05:29,2026-04-11T01:05:29,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,sec,API-Gateway
+400,2026-05-23T18:48:42,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dbteam,Mobile-App
+401,2026-05-19T18:39:40,2026-05-22T16:39:40,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,dbteam,Portal
+402,2026-05-16T19:06:15,2026-05-23T01:06:15,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,dbteam,Mobile-App
+403,2026-04-06T10:16:35,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,ops,API-Gateway
+404,2026-04-23T23:12:14,2026-04-27T19:12:14,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,sec,Mobile-App
+405,2026-04-14T19:07:20,2026-04-16T20:07:20,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,abierto,soporte,Portal
+406,2026-04-06T10:52:51,2026-04-08T19:52:51,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,ops,API-Gateway
+407,2026-05-04T02:01:34,,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,infra,API-Gateway
+408,2026-04-11T18:27:49,,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,crítica,en_progreso,infra,Notification-Service
+409,2026-05-27T21:31:04,2026-05-31T03:31:04,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,crítica,cerrado,dev,Auth-Service
+410,2026-05-18T07:15:29,2026-05-20T04:15:29,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,ops,Notification-Service
+411,2026-04-30T18:56:59,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,infra,Mobile-App
+412,2026-05-09T00:29:50,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,sec,API-Gateway
+413,2026-05-25T21:49:39,2026-05-31T05:49:39,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dbteam,API-Gateway
+414,2026-04-09T14:44:47,,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,ops,Auth-Service
+415,2026-04-07T13:58:23,2026-04-08T17:58:23,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,dev,API-Gateway
+416,2026-05-11T04:44:04,2026-05-15T05:44:04,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,sec,Auth-Service
+417,2026-04-22T21:38:45,2026-04-23T16:38:45,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,soporte,Portal
+418,2026-05-04T04:28:15,2026-05-08T05:28:15,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,soporte,Postgres
+419,2026-05-28T16:11:29,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,sec,Notification-Service
+420,2026-04-16T06:04:42,2026-04-19T19:04:42,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,infra,Mobile-App
+421,2026-04-26T18:06:42,2026-04-29T23:06:42,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,dev,API-Gateway
+422,2026-04-06T07:00:19,2026-04-10T21:00:19,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,dev,API-Gateway
+423,2026-04-10T09:59:45,2026-04-12T05:59:45,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,crítica,en_progreso,soporte,Postgres
+424,2026-05-09T14:09:57,2026-05-12T10:09:57,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,dbteam,API-Gateway
+425,2026-05-14T06:43:54,2026-05-18T23:43:54,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,soporte,API-Gateway
+426,2026-04-10T09:20:00,2026-04-14T02:20:00,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,crítica,cerrado,sec,Portal
+427,2026-05-08T14:01:21,,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,en_progreso,dbteam,Portal
+428,2026-05-09T07:57:39,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,sec,Auth-Service
+429,2026-05-31T05:20:28,2026-06-05T00:20:28,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,crítica,cerrado,ops,Portal
+430,2026-05-12T02:32:06,2026-05-16T18:32:06,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,en_progreso,infra,Portal
+431,2026-04-09T10:47:19,2026-04-13T16:47:19,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,soporte,Auth-Service
+432,2026-05-31T11:49:48,2026-06-04T23:49:48,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,sec,Portal
+433,2026-04-11T06:08:49,2026-04-12T08:08:49,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,dev,Postgres
+434,2026-05-08T04:33:21,2026-05-14T07:33:21,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,ops,Mobile-App
+435,2026-05-30T02:16:10,2026-06-03T09:16:10,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,ops,Portal
+436,2026-05-17T03:20:19,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,dbteam,Postgres
+437,2026-05-18T17:33:20,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,crítica,en_progreso,dbteam,Auth-Service
+438,2026-05-14T00:31:21,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,API-Gateway
+439,2026-05-13T21:16:27,2026-05-18T06:16:27,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,soporte,Mobile-App
+440,2026-04-16T10:25:57,2026-04-21T20:25:57,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,sec,Portal
+441,2026-04-17T20:50:14,2026-04-20T00:50:14,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,dbteam,Auth-Service
+442,2026-04-20T07:57:33,2026-04-25T06:57:33,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,soporte,API-Gateway
+443,2026-05-07T03:54:37,2026-05-11T22:54:37,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,ops,Postgres
+444,2026-04-09T18:37:42,2026-04-13T21:37:42,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,ops,API-Gateway
+445,2026-04-22T20:32:56,2026-04-25T17:32:56,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,infra,Portal
+446,2026-05-17T00:43:35,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,dbteam,Mobile-App
+447,2026-04-30T15:46:21,,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,dbteam,Notification-Service
+448,2026-04-25T11:11:58,2026-04-28T17:11:58,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,infra,Postgres
+449,2026-05-25T12:17:23,2026-06-01T00:17:23,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,dbteam,Postgres
+450,2026-05-02T13:37:27,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,ops,Portal
+451,2026-05-29T06:10:44,2026-06-01T16:10:44,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dbteam,Postgres
+452,2026-05-11T15:19:43,2026-05-12T01:19:43,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,infra,Mobile-App
+453,2026-05-17T04:32:36,,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,infra,Mobile-App
+454,2026-04-18T14:04:37,2026-04-23T15:04:37,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,ops,Auth-Service
+455,2026-05-03T14:04:49,2026-05-05T23:04:49,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,dbteam,Postgres
+456,2026-04-26T07:08:49,2026-05-01T06:08:49,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,sec,Mobile-App
+457,2026-05-31T06:13:48,2026-06-02T08:13:48,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,dbteam,Notification-Service
+458,2026-04-06T05:58:24,,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,crítica,en_progreso,sec,Notification-Service
+459,2026-04-14T21:44:11,2026-04-16T20:44:11,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,ops,Postgres
+460,2026-04-06T15:10:53,2026-04-09T14:10:53,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,abierto,soporte,API-Gateway
+461,2026-05-30T15:50:29,2026-06-04T05:50:29,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,crítica,en_progreso,soporte,Mobile-App
+462,2026-04-20T08:40:07,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,soporte,Auth-Service
+463,2026-04-01T09:36:33,2026-04-04T01:36:33,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,sec,Mobile-App
+464,2026-04-30T17:17:59,2026-05-01T05:17:59,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,sec,Postgres
+465,2026-05-13T02:30:47,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,crítica,en_progreso,ops,API-Gateway
+466,2026-05-10T03:58:14,2026-05-12T13:58:14,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,sec,API-Gateway
+467,2026-04-12T22:59:17,2026-04-19T21:59:17,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,sec,Mobile-App
+468,2026-04-05T17:12:56,2026-04-06T06:12:56,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,infra,Portal
+469,2026-05-11T11:09:26,2026-05-12T19:09:26,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,infra,Auth-Service
+470,2026-04-01T21:40:52,2026-04-02T23:40:52,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dev,Portal
+471,2026-05-20T16:04:44,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,ops,Mobile-App
+472,2026-04-20T09:26:59,,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,ops,Portal
+473,2026-05-24T05:15:21,2026-05-26T11:15:21,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,infra,Portal
+474,2026-04-11T17:19:21,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,sec,Portal
+475,2026-04-10T20:01:26,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dbteam,Notification-Service
+476,2026-04-05T20:41:43,2026-04-07T17:41:43,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,en_progreso,infra,Postgres
+477,2026-05-12T08:38:26,,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,infra,API-Gateway
+478,2026-05-02T21:50:06,2026-05-07T14:50:06,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,abierto,dbteam,API-Gateway
+479,2026-04-12T01:14:52,2026-04-16T22:14:52,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,dev,Auth-Service
+480,2026-04-17T04:37:21,2026-04-17T20:37:21,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dev,Mobile-App
+481,2026-05-13T12:59:36,2026-05-17T14:59:36,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,infra,API-Gateway
+482,2026-05-17T21:39:25,,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,abierto,infra,Postgres
+483,2026-04-02T04:48:04,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,crítica,cerrado,dbteam,Mobile-App
+484,2026-05-21T18:55:07,2026-05-28T09:55:07,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,en_progreso,dbteam,Auth-Service
+485,2026-05-08T08:49:39,2026-05-14T07:49:39,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,Notification-Service
+486,2026-05-19T03:22:44,,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,dbteam,Portal
+487,2026-05-20T05:13:51,2026-05-27T02:13:51,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,abierto,dev,Mobile-App
+488,2026-05-14T12:08:43,2026-05-19T20:08:43,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,infra,Portal
+489,2026-04-10T23:10:34,2026-04-11T09:10:34,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,sec,Auth-Service
+490,2026-04-30T13:45:52,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,dbteam,Postgres
+491,2026-04-06T06:28:13,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,sec,Notification-Service
+492,2026-05-06T06:32:15,,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,dbteam,Postgres
+493,2026-04-29T08:22:15,2026-05-03T08:22:15,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,ops,Auth-Service
+494,2026-05-10T17:31:48,2026-05-17T06:31:48,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,ops,Notification-Service
+495,2026-04-19T12:04:50,,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,infra,Mobile-App
+496,2026-04-12T23:07:17,,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,ops,Notification-Service
+497,2026-04-01T10:06:26,2026-04-01T23:06:26,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,sec,API-Gateway
+498,2026-05-27T04:07:45,2026-05-28T13:07:45,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,dbteam,Mobile-App
+499,2026-05-08T08:19:44,2026-05-14T20:19:44,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dbteam,Notification-Service
+500,2026-04-13T22:46:44,2026-04-20T09:46:44,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,dbteam,Auth-Service
+501,2026-05-24T17:56:18,2026-05-26T21:56:18,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,ops,Auth-Service
+502,2026-04-18T06:20:01,2026-04-25T02:20:01,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,sec,Mobile-App
+503,2026-05-11T12:47:38,2026-05-17T05:47:38,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,soporte,Notification-Service
+504,2026-04-15T02:38:08,2026-04-15T17:38:08,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,abierto,dbteam,Auth-Service
+505,2026-04-25T07:50:58,2026-04-25T23:50:58,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dbteam,Notification-Service
+506,2026-04-10T22:47:44,2026-04-16T22:47:44,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,ops,Mobile-App
+507,2026-04-28T22:14:47,2026-04-29T11:14:47,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,infra,Postgres
+508,2026-05-24T14:32:36,2026-05-27T07:32:36,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,infra,Auth-Service
+509,2026-05-06T16:53:56,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,dbteam,Notification-Service
+510,2026-04-18T05:25:56,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,crítica,cerrado,soporte,Notification-Service
+511,2026-04-04T22:41:04,2026-04-10T21:41:04,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,soporte,Postgres
+512,2026-05-16T06:37:50,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,soporte,Auth-Service
+513,2026-05-30T18:28:19,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,soporte,Auth-Service
+514,2026-05-01T20:39:54,2026-05-03T20:39:54,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,abierto,sec,Mobile-App
+515,2026-05-10T04:01:47,2026-05-12T13:01:47,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,sec,Mobile-App
+516,2026-05-17T02:29:50,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,ops,Auth-Service
+517,2026-05-30T14:01:37,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,soporte,Notification-Service
+518,2026-04-25T21:53:57,2026-04-28T22:53:57,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,dev,Portal
+519,2026-04-29T18:44:28,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,ops,Mobile-App
+520,2026-05-22T18:27:34,2026-05-23T11:27:34,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,en_progreso,soporte,API-Gateway
+521,2026-05-23T05:03:29,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,infra,Auth-Service
+522,2026-04-15T22:16:26,2026-04-19T11:16:26,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,dbteam,Mobile-App
+523,2026-04-07T20:08:31,2026-04-10T07:08:31,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,dev,Postgres
+524,2026-04-02T15:21:31,2026-04-03T22:21:31,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,infra,Mobile-App
+525,2026-04-05T10:03:43,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,abierto,infra,Postgres
+526,2026-05-29T21:24:03,2026-06-03T14:24:03,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,abierto,ops,Mobile-App
+527,2026-04-22T08:19:27,2026-04-26T13:19:27,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,crítica,abierto,infra,Auth-Service
+528,2026-05-07T05:27:25,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,sec,Notification-Service
+529,2026-05-23T03:39:17,2026-05-24T01:39:17,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,dbteam,API-Gateway
+530,2026-05-11T01:33:16,,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,dbteam,API-Gateway
+531,2026-04-12T03:05:23,2026-04-18T05:05:23,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,sec,Notification-Service
+532,2026-05-24T08:48:40,2026-05-25T02:48:40,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,dbteam,Postgres
+533,2026-04-13T10:45:46,2026-04-15T23:45:46,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,dbteam,Notification-Service
+534,2026-05-14T18:04:52,2026-05-18T01:04:52,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,dbteam,Notification-Service
+535,2026-04-17T08:57:30,2026-04-20T00:57:30,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,dbteam,Postgres
+536,2026-04-14T00:57:18,2026-04-17T13:57:18,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dev,Mobile-App
+537,2026-04-11T13:35:54,2026-04-18T01:35:54,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,abierto,sec,API-Gateway
+538,2026-04-26T13:22:52,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,sec,Auth-Service
+539,2026-04-04T00:41:16,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,soporte,Mobile-App
+540,2026-04-26T07:16:48,2026-05-02T02:16:48,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,sec,Auth-Service
+541,2026-04-29T06:04:37,2026-05-04T15:04:37,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,infra,API-Gateway
+542,2026-05-30T14:48:27,2026-06-05T02:48:27,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,sec,Auth-Service
+543,2026-04-15T04:40:06,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,ops,Portal
+544,2026-04-26T15:59:48,2026-04-27T02:59:48,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dev,Notification-Service
+545,2026-05-15T03:23:45,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,infra,Postgres
+546,2026-04-26T13:34:15,2026-05-02T15:34:15,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,infra,Portal
+547,2026-05-21T03:54:42,2026-05-23T13:54:42,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,dev,Notification-Service
+548,2026-05-29T15:54:49,2026-05-31T03:54:49,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,dbteam,API-Gateway
+549,2026-04-15T14:05:07,2026-04-19T11:05:07,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,dbteam,Auth-Service
+550,2026-04-12T00:05:53,2026-04-17T03:05:53,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dev,Portal
+551,2026-04-24T15:47:34,2026-04-30T18:47:34,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,API-Gateway
+552,2026-04-06T10:17:03,2026-04-08T09:17:03,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,soporte,Auth-Service
+553,2026-04-28T12:29:49,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dev,API-Gateway
+554,2026-04-22T07:09:17,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,ops,Mobile-App
+555,2026-05-20T14:15:42,2026-05-24T06:15:42,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,soporte,Portal
+556,2026-04-20T15:30:22,2026-04-26T01:30:22,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,ops,Notification-Service
+557,2026-05-30T16:28:01,2026-06-05T09:28:01,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,Mobile-App
+558,2026-04-01T02:47:48,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,soporte,Auth-Service
+559,2026-05-22T10:33:43,2026-05-27T14:33:43,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,infra,Mobile-App
+560,2026-04-10T11:41:48,2026-04-13T05:41:48,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,abierto,sec,Mobile-App
+561,2026-05-10T16:12:57,2026-05-10T18:12:57,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,soporte,Notification-Service
+562,2026-04-20T22:39:36,2026-04-24T07:39:36,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,sec,Postgres
+563,2026-04-26T08:52:47,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dev,API-Gateway
+564,2026-05-11T02:53:29,2026-05-17T01:53:29,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,dbteam,Postgres
+565,2026-05-27T02:01:29,2026-05-31T08:01:29,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,infra,API-Gateway
+566,2026-05-14T08:38:29,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,dbteam,Mobile-App
+567,2026-05-30T14:46:58,2026-05-31T04:46:58,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,crítica,abierto,soporte,API-Gateway
+568,2026-05-16T19:04:03,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,soporte,Mobile-App
+569,2026-04-04T15:58:34,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,ops,Auth-Service
+570,2026-05-18T23:57:42,2026-05-21T03:57:42,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,sec,Mobile-App
+571,2026-04-23T11:49:56,2026-04-23T21:49:56,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,Postgres
+572,2026-05-09T18:44:52,2026-05-14T00:44:52,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,soporte,Portal
+573,2026-05-24T08:38:37,2026-05-30T08:38:37,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,ops,Mobile-App
+574,2026-04-19T21:16:35,2026-04-24T05:16:35,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,soporte,Mobile-App
+575,2026-04-08T00:40:17,2026-04-11T16:40:17,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,sec,Postgres
+576,2026-05-13T23:43:32,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,dev,Auth-Service
+577,2026-05-15T17:33:23,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,dev,Auth-Service
+578,2026-04-22T09:31:40,2026-04-24T20:31:40,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,sec,Portal
+579,2026-04-26T13:38:57,2026-04-27T13:38:57,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,dev,Postgres
+580,2026-05-05T07:48:11,2026-05-11T10:48:11,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,ops,Notification-Service
+581,2026-04-20T09:15:24,2026-04-22T23:15:24,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,ops,Mobile-App
+582,2026-05-05T13:36:14,2026-05-06T17:36:14,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,sec,Portal
+583,2026-05-23T13:43:32,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,sec,Postgres
+584,2026-05-18T15:39:33,2026-05-24T02:39:33,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,soporte,Mobile-App
+585,2026-05-12T02:04:16,2026-05-17T21:04:16,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,ops,Notification-Service
+586,2026-04-12T16:28:41,2026-04-17T14:28:41,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,sec,Portal
+587,2026-05-02T14:19:16,2026-05-05T09:19:16,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,sec,Postgres
+588,2026-05-06T12:39:54,2026-05-11T01:39:54,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dev,Postgres
+589,2026-05-14T18:16:28,2026-05-16T04:16:28,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,ops,Mobile-App
+590,2026-05-12T23:08:33,,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,dev,Portal
+591,2026-04-18T03:31:29,2026-04-19T14:31:29,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,en_progreso,sec,Mobile-App
+592,2026-04-05T15:10:14,2026-04-07T09:10:14,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,infra,Portal
+593,2026-05-14T16:14:15,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,dbteam,Postgres
+594,2026-04-02T22:13:10,2026-04-06T16:13:10,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,sec,API-Gateway
+595,2026-04-28T15:11:11,2026-05-04T02:11:11,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,en_progreso,dbteam,Notification-Service
+596,2026-04-15T01:31:15,,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dev,Portal
+597,2026-04-08T16:20:38,2026-04-11T03:20:38,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,sec,Auth-Service
+598,2026-05-09T09:28:39,2026-05-14T03:28:39,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,dev,Notification-Service
+599,2026-04-17T05:52:46,2026-04-17T11:52:46,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,infra,Auth-Service
+600,2026-04-08T18:33:51,2026-04-13T00:33:51,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,sec,Portal
+601,2026-04-03T13:26:04,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,soporte,Auth-Service
+602,2026-05-08T20:24:27,2026-05-11T12:24:27,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,sec,API-Gateway
+603,2026-04-03T18:34:33,2026-04-07T14:34:33,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,en_progreso,sec,Postgres
+604,2026-05-24T06:12:11,2026-05-30T01:12:11,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,sec,Notification-Service
+605,2026-05-21T19:44:59,2026-05-27T12:44:59,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,soporte,Notification-Service
+606,2026-04-30T21:23:05,2026-05-03T16:23:05,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,ops,Postgres
+607,2026-04-28T20:12:16,2026-04-28T23:12:16,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,en_progreso,soporte,Notification-Service
+608,2026-04-29T10:33:32,2026-04-29T12:33:32,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,dev,Notification-Service
+609,2026-04-25T06:18:00,2026-05-02T04:18:00,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,infra,API-Gateway
+610,2026-05-21T03:47:19,,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,dbteam,Notification-Service
+611,2026-04-19T06:04:23,,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,sec,Notification-Service
+612,2026-04-27T10:07:06,,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,sec,Portal
+613,2026-04-19T01:15:57,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,soporte,API-Gateway
+614,2026-04-09T18:10:27,2026-04-15T01:10:27,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dev,Postgres
+615,2026-05-16T00:27:47,2026-05-16T09:27:47,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,soporte,Postgres
+616,2026-05-09T02:24:32,2026-05-14T03:24:32,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,en_progreso,dev,Portal
+617,2026-04-12T20:11:27,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,ops,Auth-Service
+618,2026-04-04T06:05:04,2026-04-05T07:05:04,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,dbteam,Postgres
+619,2026-04-16T09:35:29,2026-04-16T20:35:29,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,ops,Postgres
+620,2026-04-06T01:22:21,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,soporte,API-Gateway
+621,2026-04-27T19:21:35,2026-05-02T01:21:35,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,infra,Notification-Service
+622,2026-05-28T21:16:31,2026-05-29T20:16:31,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dbteam,Auth-Service
+623,2026-04-06T19:55:55,2026-04-13T17:55:55,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,sec,Auth-Service
+624,2026-05-04T17:18:32,,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,infra,API-Gateway
+625,2026-04-25T08:09:52,,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dev,API-Gateway
+626,2026-05-26T00:30:38,2026-05-29T18:30:38,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,sec,API-Gateway
+627,2026-04-07T16:29:38,2026-04-12T12:29:38,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,infra,Mobile-App
+628,2026-05-07T19:14:07,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,infra,Portal
+629,2026-05-23T07:51:34,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,abierto,dbteam,Postgres
+630,2026-05-10T18:54:49,2026-05-11T23:54:49,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,ops,Portal
+631,2026-04-20T14:52:41,2026-04-22T16:52:41,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,infra,Notification-Service
+632,2026-05-22T01:15:09,2026-05-28T09:15:09,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,soporte,Portal
+633,2026-04-21T06:23:42,2026-04-22T03:23:42,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,dev,Postgres
+634,2026-04-06T15:50:56,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,API-Gateway
+635,2026-05-21T10:29:18,2026-05-23T22:29:18,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,ops,Mobile-App
+636,2026-05-31T17:06:46,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,sec,Postgres
+637,2026-05-15T12:53:47,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,dev,Mobile-App
+638,2026-05-03T18:27:43,2026-05-09T11:27:43,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,sec,Postgres
+639,2026-05-07T02:10:09,2026-05-13T21:10:09,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,ops,Notification-Service
+640,2026-05-24T10:08:56,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,crítica,en_progreso,dev,Portal
+641,2026-04-04T08:46:13,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,dbteam,Portal
+642,2026-04-30T03:49:43,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,infra,Postgres
+643,2026-05-24T18:07:43,2026-05-30T21:07:43,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,ops,API-Gateway
+644,2026-04-26T17:28:01,2026-05-02T23:28:01,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,sec,Notification-Service
+645,2026-05-26T06:01:02,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,ops,Notification-Service
+646,2026-05-26T22:43:08,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,dev,Portal
+647,2026-04-06T10:18:33,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,en_progreso,soporte,API-Gateway
+648,2026-05-29T11:27:52,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dbteam,Mobile-App
+649,2026-05-25T20:20:32,2026-05-31T05:20:32,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dev,Notification-Service
+650,2026-05-28T18:45:30,2026-05-29T18:45:30,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,ops,Postgres
+651,2026-04-09T00:20:38,2026-04-09T13:20:38,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,dev,Auth-Service
+652,2026-04-13T15:47:46,,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,ops,Mobile-App
+653,2026-05-30T19:22:35,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,dev,Postgres
+654,2026-05-26T22:13:11,2026-05-31T08:13:11,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,sec,Auth-Service
+655,2026-04-03T08:24:21,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dev,Mobile-App
+656,2026-04-15T03:46:54,2026-04-17T15:46:54,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,soporte,Portal
+657,2026-04-06T07:04:58,2026-04-12T22:04:58,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,soporte,Postgres
+658,2026-05-14T16:43:10,2026-05-18T05:43:10,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,dbteam,Mobile-App
+659,2026-05-17T21:31:58,2026-05-19T10:31:58,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,sec,Portal
+660,2026-04-25T19:15:23,2026-04-28T20:15:23,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,soporte,Portal
+661,2026-05-08T17:36:31,2026-05-12T14:36:31,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,infra,Notification-Service
+662,2026-04-23T10:39:42,,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,sec,Mobile-App
+663,2026-04-09T13:06:10,2026-04-14T22:06:10,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,dbteam,Postgres
+664,2026-05-18T13:37:34,2026-05-20T06:37:34,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,en_progreso,dbteam,API-Gateway
+665,2026-05-19T16:00:02,2026-05-20T08:00:02,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,soporte,Mobile-App
+666,2026-04-28T04:53:56,2026-05-01T20:53:56,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,infra,Mobile-App
+667,2026-05-31T17:34:40,2026-06-05T04:34:40,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,sec,Postgres
+668,2026-05-14T14:38:24,2026-05-16T19:38:24,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,ops,API-Gateway
+669,2026-05-01T00:01:06,2026-05-06T15:01:06,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,crítica,cerrado,ops,Auth-Service
+670,2026-05-25T20:10:57,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,API-Gateway
+671,2026-05-01T20:03:21,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,dev,Notification-Service
+672,2026-04-30T10:51:08,2026-05-07T06:51:08,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,ops,API-Gateway
+673,2026-04-03T13:02:46,,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,sec,API-Gateway
+674,2026-04-23T10:03:53,2026-04-27T06:03:53,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,dev,Auth-Service
+675,2026-05-07T07:23:18,2026-05-11T11:23:18,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,soporte,Notification-Service
+676,2026-04-02T10:59:08,,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,ops,Portal
+677,2026-04-18T04:37:19,,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,ops,Notification-Service
+678,2026-05-10T07:24:28,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,infra,Mobile-App
+679,2026-05-28T15:40:04,2026-06-04T12:40:04,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,soporte,API-Gateway
+680,2026-05-21T08:39:53,2026-05-21T19:39:53,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,soporte,API-Gateway
+681,2026-04-29T06:29:49,2026-05-02T12:29:49,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,sec,Portal
+682,2026-05-21T04:37:35,,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,ops,Mobile-App
+683,2026-05-24T01:13:15,2026-05-28T11:13:15,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,infra,API-Gateway
+684,2026-05-15T03:29:19,2026-05-18T14:29:19,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,soporte,Auth-Service
+685,2026-05-14T15:10:27,2026-05-15T13:10:27,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,sec,API-Gateway
+686,2026-05-07T18:23:06,2026-05-08T06:23:06,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,infra,API-Gateway
+687,2026-04-16T17:46:35,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dev,Postgres
+688,2026-05-31T19:44:27,2026-06-02T05:44:27,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,dev,Notification-Service
+689,2026-05-19T09:55:14,2026-05-19T11:55:14,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,dev,Notification-Service
+690,2026-05-10T19:43:19,2026-05-17T05:43:19,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,Auth-Service
+691,2026-05-25T03:10:57,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,dbteam,Portal
+692,2026-04-15T02:44:48,,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,soporte,Notification-Service
+693,2026-04-18T07:20:55,2026-04-21T08:20:55,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,crítica,cerrado,dbteam,Portal
+694,2026-04-10T00:59:59,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,dev,Mobile-App
+695,2026-04-07T07:17:17,2026-04-08T18:17:17,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,ops,Auth-Service
+696,2026-04-21T07:07:26,2026-04-22T11:07:26,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,infra,Postgres
+697,2026-05-12T11:06:25,2026-05-15T21:06:25,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,dev,Mobile-App
+698,2026-05-19T07:49:15,2026-05-21T06:49:15,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,soporte,Portal
+699,2026-04-03T07:53:35,2026-04-04T14:53:35,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,dev,Portal
+700,2026-05-03T09:47:32,2026-05-10T05:47:32,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dbteam,Portal
+701,2026-04-30T21:09:43,2026-05-06T18:09:43,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,dev,Auth-Service
+702,2026-05-26T05:40:59,2026-05-26T13:40:59,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,infra,Notification-Service
+703,2026-05-17T01:39:58,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,sec,Postgres
+704,2026-05-15T21:38:00,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,en_progreso,infra,Auth-Service
+705,2026-05-01T15:10:29,2026-05-01T20:10:29,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,dbteam,Portal
+706,2026-04-15T11:54:20,2026-04-15T19:54:20,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,sec,Mobile-App
+707,2026-05-08T19:45:18,2026-05-10T01:45:18,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,soporte,Postgres
+708,2026-05-11T04:23:09,2026-05-13T17:23:09,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,en_progreso,sec,Postgres
+709,2026-04-17T23:48:33,2026-04-18T09:48:33,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,en_progreso,soporte,Notification-Service
+710,2026-05-19T13:12:39,2026-05-23T05:12:39,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,abierto,soporte,Mobile-App
+711,2026-04-13T21:15:12,2026-04-14T07:15:12,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,soporte,Postgres
+712,2026-04-05T06:35:50,2026-04-11T15:35:50,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,soporte,Mobile-App
+713,2026-05-01T08:07:58,2026-05-04T16:07:58,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,dbteam,Mobile-App
+714,2026-05-01T23:40:22,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,soporte,Portal
+715,2026-05-31T11:34:01,2026-06-01T14:34:01,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,infra,Postgres
+716,2026-05-26T17:42:36,2026-05-27T12:42:36,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,abierto,soporte,Notification-Service
+717,2026-04-05T21:34:15,2026-04-06T11:34:15,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,sec,Auth-Service
+718,2026-05-14T06:52:25,2026-05-17T14:52:25,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,sec,Portal
+719,2026-05-16T05:08:55,2026-05-17T05:08:55,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,infra,Auth-Service
+720,2026-05-16T04:27:09,2026-05-18T14:27:09,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,en_progreso,infra,Auth-Service
+721,2026-05-03T01:43:11,,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,abierto,soporte,Postgres
+722,2026-05-17T11:20:24,2026-05-19T07:20:24,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,abierto,soporte,Notification-Service
+723,2026-04-11T09:17:04,2026-04-18T08:17:04,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,en_progreso,dev,API-Gateway
+724,2026-05-31T06:44:35,2026-06-01T23:44:35,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,infra,Mobile-App
+725,2026-05-12T20:38:55,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,en_progreso,infra,Auth-Service
+726,2026-04-08T13:30:25,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dbteam,Mobile-App
+727,2026-04-10T11:33:00,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,crítica,abierto,soporte,Auth-Service
+728,2026-05-28T21:43:31,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,soporte,API-Gateway
+729,2026-04-14T11:41:58,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,dev,Mobile-App
+730,2026-04-29T07:15:06,2026-05-05T11:15:06,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,dbteam,Mobile-App
+731,2026-04-30T13:39:11,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,crítica,cerrado,sec,Mobile-App
+732,2026-05-10T05:50:53,,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,soporte,Portal
+733,2026-05-25T08:57:54,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,ops,Notification-Service
+734,2026-05-28T07:10:53,2026-05-31T17:10:53,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,ops,Auth-Service
+735,2026-04-17T20:04:29,2026-04-19T21:04:29,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,dev,API-Gateway
+736,2026-04-29T00:11:09,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,soporte,API-Gateway
+737,2026-05-18T06:05:46,2026-05-19T17:05:46,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,en_progreso,dev,Auth-Service
+738,2026-05-29T16:25:22,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,dev,Notification-Service
+739,2026-05-05T11:55:33,2026-05-10T00:55:33,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,ops,Auth-Service
+740,2026-05-19T17:06:46,2026-05-25T13:06:46,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,abierto,dev,Auth-Service
+741,2026-05-06T18:51:01,2026-05-11T22:51:01,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dbteam,Notification-Service
+742,2026-05-21T04:34:47,2026-05-27T17:34:47,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,infra,Portal
+743,2026-05-23T08:25:14,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,soporte,Notification-Service
+744,2026-05-15T01:58:39,2026-05-20T02:58:39,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,dbteam,Postgres
+745,2026-04-17T06:19:20,2026-04-23T15:19:20,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,soporte,Auth-Service
+746,2026-05-16T22:32:38,2026-05-23T01:32:38,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,dbteam,Notification-Service
+747,2026-04-09T00:15:45,2026-04-09T20:15:45,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dbteam,Postgres
+748,2026-04-02T09:05:43,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,infra,Notification-Service
+749,2026-05-06T21:37:08,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,Postgres
+750,2026-04-09T04:40:10,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,dev,Notification-Service
+751,2026-04-24T02:27:27,2026-04-30T22:27:27,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,soporte,Auth-Service
+752,2026-04-26T16:05:10,,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,dbteam,Notification-Service
+753,2026-05-22T16:51:48,2026-05-26T20:51:48,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,soporte,Postgres
+754,2026-05-14T13:49:40,2026-05-17T22:49:40,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,dbteam,Notification-Service
+755,2026-05-30T06:32:04,,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,soporte,Postgres
+756,2026-05-27T17:13:50,2026-05-30T07:13:50,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,ops,Postgres
+757,2026-05-24T04:01:47,2026-05-24T07:01:47,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,soporte,Auth-Service
+758,2026-05-14T07:07:14,2026-05-17T08:07:14,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,soporte,Mobile-App
+759,2026-04-22T01:14:17,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,sec,API-Gateway
+760,2026-05-07T12:02:47,2026-05-14T10:02:47,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,dbteam,Postgres
+761,2026-05-16T08:05:07,2026-05-17T04:05:07,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,en_progreso,dev,Auth-Service
+762,2026-05-02T09:35:10,2026-05-03T04:35:10,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,soporte,Postgres
+763,2026-04-26T16:42:49,2026-04-27T10:42:49,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,abierto,dev,Portal
+764,2026-04-14T23:14:50,2026-04-19T14:14:50,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,soporte,Portal
+765,2026-04-08T01:54:53,2026-04-10T18:54:53,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,infra,Auth-Service
+766,2026-04-01T02:01:18,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dev,Mobile-App
+767,2026-04-01T08:37:49,2026-04-06T14:37:49,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,soporte,Mobile-App
+768,2026-04-22T22:15:40,2026-04-28T02:15:40,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,soporte,Auth-Service
+769,2026-04-09T19:16:09,2026-04-13T11:16:09,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,ops,API-Gateway
+770,2026-05-24T20:01:17,2026-05-28T23:01:17,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,soporte,Auth-Service
+771,2026-05-05T21:08:20,2026-05-12T15:08:20,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,infra,Mobile-App
+772,2026-04-24T03:42:38,2026-04-24T20:42:38,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,dev,Portal
+773,2026-04-04T14:18:56,2026-04-08T05:18:56,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,infra,Auth-Service
+774,2026-05-21T18:57:25,2026-05-27T12:57:25,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,abierto,ops,Notification-Service
+775,2026-04-02T20:25:12,2026-04-09T11:25:12,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,abierto,ops,Auth-Service
+776,2026-04-05T20:24:38,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,abierto,sec,Portal
+777,2026-04-11T07:46:10,2026-04-17T16:46:10,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,dbteam,Auth-Service
+778,2026-05-10T00:44:52,2026-05-16T04:44:52,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,ops,Portal
+779,2026-05-28T13:59:19,2026-05-29T06:59:19,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,infra,Postgres
+780,2026-05-24T17:32:00,2026-05-27T08:32:00,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,infra,Mobile-App
+781,2026-05-07T12:26:55,,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,soporte,Auth-Service
+782,2026-05-28T15:29:32,,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,en_progreso,infra,Postgres
+783,2026-05-21T18:52:50,2026-05-24T08:52:50,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,sec,Portal
+784,2026-05-31T21:27:44,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,ops,Portal
+785,2026-05-22T11:27:11,,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,sec,API-Gateway
+786,2026-05-16T01:42:06,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,ops,Auth-Service
+787,2026-05-17T01:27:43,2026-05-18T18:27:43,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,ops,Notification-Service
+788,2026-04-25T09:45:43,2026-04-30T06:45:43,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,ops,API-Gateway
+789,2026-04-03T19:43:36,2026-04-05T01:43:36,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,dbteam,Notification-Service
+790,2026-04-20T07:07:27,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,en_progreso,soporte,API-Gateway
+791,2026-05-11T01:25:01,,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,soporte,Notification-Service
+792,2026-04-15T01:44:15,2026-04-21T14:44:15,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,infra,API-Gateway
+793,2026-05-05T19:34:32,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,soporte,Postgres
+794,2026-04-14T06:04:17,2026-04-19T06:04:17,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,dbteam,Mobile-App
+795,2026-04-16T05:20:34,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,ops,Portal
+796,2026-05-10T23:19:17,,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dbteam,Portal
+797,2026-05-12T13:34:10,,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,sec,API-Gateway
+798,2026-05-26T16:49:10,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,sec,Portal
+799,2026-05-12T07:56:50,2026-05-17T10:56:50,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,sec,Portal
+800,2026-05-10T11:29:19,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,soporte,Portal
+801,2026-05-17T13:58:31,2026-05-19T07:58:31,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,soporte,Notification-Service
+802,2026-05-16T00:38:26,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,infra,Notification-Service
+803,2026-04-01T03:10:39,,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,soporte,Postgres
+804,2026-05-12T08:25:27,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,abierto,dbteam,Auth-Service
+805,2026-04-06T07:43:13,2026-04-10T05:43:13,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,soporte,Postgres
+806,2026-05-06T13:51:02,2026-05-12T13:51:02,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,ops,Postgres
+807,2026-04-24T04:03:16,2026-05-01T03:03:16,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,dbteam,Postgres
+808,2026-04-26T22:59:20,2026-05-01T11:59:20,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,dev,Mobile-App
+809,2026-05-22T03:15:33,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,en_progreso,infra,Auth-Service
+810,2026-04-07T08:55:24,2026-04-12T06:55:24,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,soporte,Portal
+811,2026-04-16T23:55:59,2026-04-18T13:55:59,Crash en móvil,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,infra,Portal
+812,2026-04-29T11:08:03,2026-05-05T06:08:03,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,infra,Portal
+813,2026-04-29T07:17:00,2026-04-29T13:17:00,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,dbteam,Notification-Service
+814,2026-05-27T04:28:46,2026-06-03T02:28:46,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,sec,Mobile-App
+815,2026-05-14T05:31:20,2026-05-20T07:31:20,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,dev,Postgres
+816,2026-04-28T23:25:46,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,en_progreso,ops,Mobile-App
+817,2026-04-16T14:40:03,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,crítica,cerrado,infra,Auth-Service
+818,2026-04-15T21:38:43,2026-04-17T03:38:43,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,en_progreso,dbteam,API-Gateway
+819,2026-04-20T22:02:47,2026-04-21T07:02:47,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,crítica,abierto,dev,Mobile-App
+820,2026-04-16T18:52:47,2026-04-18T02:52:47,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,dev,Postgres
+821,2026-04-16T03:37:49,2026-04-21T23:37:49,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,dbteam,Mobile-App
+822,2026-04-15T06:43:45,,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,dev,Portal
+823,2026-04-14T12:52:47,2026-04-15T18:52:47,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,dev,Postgres
+824,2026-04-09T23:29:47,2026-04-16T11:29:47,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,dbteam,API-Gateway
+825,2026-04-03T04:32:31,2026-04-07T23:32:31,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,crítica,en_progreso,dev,Postgres
+826,2026-05-29T13:29:32,2026-05-30T04:29:32,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dev,Postgres
+827,2026-05-08T11:42:27,2026-05-11T12:42:27,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,sec,Portal
+828,2026-04-21T22:36:22,,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,en_progreso,infra,Notification-Service
+829,2026-05-11T05:08:29,2026-05-17T12:08:29,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,sec,Postgres
+830,2026-04-07T10:03:39,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,dbteam,Notification-Service
+831,2026-04-17T23:31:48,2026-04-24T01:31:48,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dbteam,Mobile-App
+832,2026-05-18T15:08:50,2026-05-21T21:08:50,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,ops,Portal
+833,2026-04-01T05:42:04,2026-04-04T10:42:04,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dbteam,Notification-Service
+834,2026-04-18T09:58:03,2026-04-25T07:58:03,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,soporte,Mobile-App
+835,2026-05-06T02:57:38,2026-05-12T03:57:38,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,en_progreso,infra,Portal
+836,2026-05-07T05:37:27,2026-05-13T09:37:27,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,dbteam,Notification-Service
+837,2026-04-14T03:43:54,2026-04-14T17:43:54,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,dbteam,Portal
+838,2026-04-29T03:24:50,2026-05-05T23:24:50,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,abierto,soporte,Mobile-App
+839,2026-04-17T05:27:17,2026-04-20T14:27:17,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dbteam,Portal
+840,2026-05-22T21:17:22,2026-05-24T10:17:22,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,en_progreso,dev,Notification-Service
+841,2026-05-04T00:59:13,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,ops,Mobile-App
+842,2026-05-30T13:23:30,2026-06-05T04:23:30,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,soporte,API-Gateway
+843,2026-04-02T16:29:48,2026-04-06T00:29:48,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,sec,Mobile-App
+844,2026-05-04T05:01:22,2026-05-07T11:01:22,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,ops,Auth-Service
+845,2026-04-22T23:57:24,2026-04-25T05:57:24,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,soporte,Portal
+846,2026-04-02T19:49:19,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,infra,Mobile-App
+847,2026-05-28T14:12:02,2026-05-29T21:12:02,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,soporte,Portal
+848,2026-05-29T10:16:36,2026-05-31T14:16:36,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,infra,Postgres
+849,2026-05-27T06:55:06,2026-05-29T00:55:06,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,abierto,sec,Portal
+850,2026-05-22T08:17:00,2026-05-24T10:17:00,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,infra,Portal
+851,2026-04-21T18:41:31,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dev,Auth-Service
+852,2026-04-11T10:05:03,2026-04-15T05:05:03,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,soporte,Postgres
+853,2026-04-13T00:02:41,2026-04-18T14:02:41,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,sec,Auth-Service
+854,2026-04-04T22:37:29,2026-04-10T05:37:29,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,dbteam,Auth-Service
+855,2026-05-14T02:29:31,2026-05-18T11:29:31,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,abierto,dev,Auth-Service
+856,2026-05-06T16:12:01,2026-05-11T22:12:01,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,infra,Portal
+857,2026-04-12T13:47:51,2026-04-16T20:47:51,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,ops,Portal
+858,2026-05-06T07:30:20,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,API-Gateway
+859,2026-05-12T05:37:57,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,dev,Postgres
+860,2026-05-17T04:45:20,2026-05-21T12:45:20,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,soporte,Postgres
+861,2026-05-18T12:14:53,2026-05-25T05:14:53,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,soporte,Notification-Service
+862,2026-04-03T14:19:45,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,soporte,Portal
+863,2026-05-21T11:34:07,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dev,Mobile-App
+864,2026-04-26T09:43:27,2026-05-02T04:43:27,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,crítica,abierto,dev,Portal
+865,2026-05-08T05:55:20,2026-05-12T06:55:20,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,infra,Postgres
+866,2026-04-16T22:29:01,2026-04-18T09:29:01,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,abierto,infra,Notification-Service
+867,2026-05-24T18:24:36,2026-05-30T21:24:36,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,abierto,soporte,Notification-Service
+868,2026-04-26T13:44:43,2026-04-30T14:44:43,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,en_progreso,soporte,Portal
+869,2026-05-28T07:52:46,2026-06-01T05:52:46,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,dev,Portal
+870,2026-05-12T13:39:27,2026-05-16T09:39:27,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,ops,Auth-Service
+871,2026-05-01T07:14:40,2026-05-02T00:14:40,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,sec,Postgres
+872,2026-04-04T15:05:46,2026-04-09T04:05:46,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,Portal
+873,2026-05-01T17:31:54,2026-05-05T21:31:54,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,abierto,infra,API-Gateway
+874,2026-05-03T14:51:39,2026-05-07T05:51:39,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,dev,Auth-Service
+875,2026-04-08T07:30:39,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,abierto,sec,Notification-Service
+876,2026-04-22T22:21:08,2026-04-23T22:21:08,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,en_progreso,sec,Mobile-App
+877,2026-05-17T03:27:20,2026-05-20T20:27:20,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,dbteam,Notification-Service
+878,2026-05-23T10:10:08,2026-05-27T21:10:08,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,en_progreso,sec,API-Gateway
+879,2026-04-02T19:20:55,2026-04-08T08:20:55,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,infra,Notification-Service
+880,2026-04-27T00:20:09,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,soporte,Mobile-App
+881,2026-04-20T11:32:37,2026-04-22T01:32:37,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dev,Notification-Service
+882,2026-05-01T22:30:56,,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,dbteam,Auth-Service
+883,2026-04-16T14:11:18,2026-04-23T00:11:18,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,abierto,soporte,API-Gateway
+884,2026-05-01T03:36:43,2026-05-07T03:36:43,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,abierto,ops,Postgres
+885,2026-04-14T05:54:23,2026-04-17T05:54:23,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,abierto,infra,Notification-Service
+886,2026-04-02T22:23:26,2026-04-03T20:23:26,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,dev,Postgres
+887,2026-04-09T18:25:44,2026-04-11T06:25:44,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,soporte,Mobile-App
+888,2026-05-27T08:28:33,,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,sec,Portal
+889,2026-05-01T10:17:56,2026-05-07T16:17:56,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,dev,API-Gateway
+890,2026-04-15T00:11:30,2026-04-17T07:11:30,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,Notification-Service
+891,2026-05-22T19:04:30,2026-05-24T00:04:30,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,dbteam,API-Gateway
+892,2026-05-06T05:50:48,2026-05-10T04:50:48,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,sec,Portal
+893,2026-04-06T07:23:44,2026-04-08T21:23:44,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,dbteam,Auth-Service
+894,2026-04-12T20:24:21,2026-04-15T09:24:21,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,dev,Postgres
+895,2026-04-30T05:07:12,2026-05-02T18:07:12,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,abierto,dev,Auth-Service
+896,2026-05-01T19:05:35,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,en_progreso,soporte,Notification-Service
+897,2026-05-16T17:43:20,,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,soporte,API-Gateway
+898,2026-04-26T08:06:15,2026-04-30T03:06:15,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,abierto,soporte,Auth-Service
+899,2026-04-18T20:08:39,2026-04-25T17:08:39,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,dbteam,Mobile-App
+900,2026-04-08T23:36:52,2026-04-11T15:36:52,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,dbteam,Notification-Service
+901,2026-05-17T10:40:20,,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,dbteam,Postgres
+902,2026-04-20T06:55:12,2026-04-24T05:55:12,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,cerrado,sec,API-Gateway
+903,2026-04-03T00:18:54,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,ops,Postgres
+904,2026-04-17T09:13:47,2026-04-24T00:13:47,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,cerrado,ops,Mobile-App
+905,2026-04-12T09:26:47,2026-04-18T00:26:47,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,en_progreso,ops,Auth-Service
+906,2026-04-20T17:21:46,2026-04-23T14:21:46,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,ops,Mobile-App
+907,2026-04-21T22:18:23,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,ops,Portal
+908,2026-04-29T04:11:54,,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,en_progreso,infra,Auth-Service
+909,2026-05-15T11:35:59,2026-05-20T12:35:59,Timeout en gateway,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,crítica,en_progreso,ops,Auth-Service
+910,2026-05-08T05:36:33,,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,soporte,Postgres
+911,2026-04-23T19:13:12,2026-04-27T14:13:12,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,dev,Postgres
+912,2026-05-09T07:42:36,2026-05-10T17:42:36,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,sec,Notification-Service
+913,2026-05-03T22:20:20,,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,ops,Postgres
+914,2026-04-12T08:15:42,2026-04-13T17:15:42,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,dbteam,Postgres
+915,2026-05-30T12:14:02,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,abierto,infra,Notification-Service
+916,2026-04-15T16:28:20,2026-04-22T11:28:20,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,ops,API-Gateway
+917,2026-04-04T11:33:54,2026-04-06T05:33:54,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dev,Portal
+918,2026-05-13T20:48:55,2026-05-19T20:48:55,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,ops,Portal
+919,2026-05-04T22:38:13,2026-05-07T23:38:13,Pérdida de paquetes,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,cerrado,sec,Auth-Service
+920,2026-05-27T20:43:38,2026-05-27T22:43:38,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,dev,Auth-Service
+921,2026-04-10T03:44:49,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,cerrado,dev,Postgres
+922,2026-05-28T07:35:18,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,infra,Auth-Service
+923,2026-05-17T14:08:36,2026-05-20T11:08:36,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,abierto,sec,Notification-Service
+924,2026-05-02T13:06:28,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,abierto,infra,Postgres
+925,2026-05-02T09:02:33,,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,soporte,Notification-Service
+926,2026-04-25T18:34:29,2026-04-30T01:34:29,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,abierto,dev,Postgres
+927,2026-04-15T23:09:35,2026-04-21T05:09:35,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,infra,Mobile-App
+928,2026-04-13T17:55:12,2026-04-14T18:55:12,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,dev,Notification-Service
+929,2026-04-27T01:36:08,2026-05-01T14:36:08,Restablecimiento contraseña fallido,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,dev,Auth-Service
+930,2026-05-12T08:41:30,2026-05-17T20:41:30,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,infra,API-Gateway
+931,2026-05-19T02:11:04,2026-05-26T00:11:04,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,en_progreso,dev,Postgres
+932,2026-04-15T10:16:41,,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,dbteam,Mobile-App
+933,2026-04-05T15:12:53,2026-04-06T03:12:53,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,en_progreso,dev,Auth-Service
+934,2026-05-26T04:39:00,,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,soporte,Portal
+935,2026-05-15T22:35:10,2026-05-17T21:35:10,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,en_progreso,infra,Postgres
+936,2026-05-01T11:32:52,2026-05-06T08:32:52,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,ops,API-Gateway
+937,2026-04-18T23:17:05,2026-04-25T10:17:05,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,abierto,dev,Portal
+938,2026-04-02T07:00:07,2026-04-07T10:00:07,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,sec,Auth-Service
+939,2026-05-18T06:08:44,2026-05-24T20:08:44,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,abierto,ops,Portal
+940,2026-04-19T12:36:03,2026-04-19T17:36:03,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,en_progreso,infra,API-Gateway
+941,2026-04-24T11:23:19,2026-05-01T04:23:19,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,ops,Notification-Service
+942,2026-05-11T23:02:59,2026-05-13T18:02:59,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,crítica,en_progreso,dev,Mobile-App
+943,2026-04-24T13:22:05,2026-04-30T15:22:05,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,infra,Auth-Service
+944,2026-05-12T22:08:19,,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,sec,Postgres
+945,2026-04-04T14:15:22,2026-04-09T19:15:22,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,abierto,soporte,Notification-Service
+946,2026-05-26T23:07:01,2026-05-27T16:07:01,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,abierto,sec,Auth-Service
+947,2026-05-04T16:01:08,2026-05-09T08:01:08,Token expirado,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,abierto,dbteam,Notification-Service
+948,2026-04-23T12:50:22,2026-04-29T19:50:22,Acceso no autorizado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,cerrado,infra,Auth-Service
+949,2026-05-16T11:36:28,2026-05-19T15:36:28,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,crítica,cerrado,infra,Auth-Service
+950,2026-05-05T23:27:22,,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,en_progreso,infra,Portal
+951,2026-05-17T21:12:52,2026-05-20T01:12:52,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,en_progreso,dev,Postgres
+952,2026-04-23T18:56:04,2026-04-24T07:56:04,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,en_progreso,ops,API-Gateway
+953,2026-05-19T21:11:27,2026-05-20T14:11:27,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,sec,API-Gateway
+954,2026-05-18T05:18:47,2026-05-21T21:18:47,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,cerrado,sec,Postgres
+955,2026-04-15T16:16:16,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,media,cerrado,dev,Notification-Service
+956,2026-04-11T18:29:15,,Webhook fallido,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,abierto,soporte,API-Gateway
+957,2026-04-12T11:05:53,,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,cerrado,sec,Notification-Service
+958,2026-04-10T15:22:20,2026-04-14T13:22:20,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,en_progreso,dev,Portal
+959,2026-04-24T19:37:40,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,abierto,dbteam,Postgres
+960,2026-05-11T07:02:24,2026-05-13T22:02:24,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,alta,abierto,dev,Notification-Service
+961,2026-05-10T17:45:35,,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,en_progreso,soporte,Auth-Service
+962,2026-05-21T05:30:35,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,baja,cerrado,ops,Notification-Service
+963,2026-04-06T23:13:53,2026-04-07T09:13:53,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,alta,abierto,infra,Auth-Service
+964,2026-05-21T11:10:16,,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,cerrado,dbteam,Auth-Service
+965,2026-05-01T10:57:46,,Error 401 en inicio de sesión,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,alta,cerrado,ops,Auth-Service
+966,2026-05-10T05:14:38,2026-05-12T10:14:38,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,infra,Notification-Service
+967,2026-04-20T03:43:56,,Fallo login,Usuario reporta que no puede iniciar sesión; aparece código de error 401. Revisar logs de auth.,auth,media,en_progreso,infra,Auth-Service
+968,2026-04-13T05:36:51,2026-04-19T00:36:51,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,sec,Postgres
+969,2026-04-16T12:53:26,2026-04-22T07:53:26,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,infra,Notification-Service
+970,2026-05-20T01:22:30,2026-05-20T17:22:30,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,cerrado,soporte,Portal
+971,2026-04-13T02:41:17,2026-04-19T05:41:17,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,infra,Mobile-App
+972,2026-05-25T21:56:13,,Escaneo de vulnerabilidades,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,en_progreso,infra,Mobile-App
+973,2026-04-14T14:09:25,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,ops,Postgres
+974,2026-05-15T02:37:05,2026-05-19T15:37:05,Error en API externa,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,ops,Notification-Service
+975,2026-04-21T20:29:02,2026-04-25T19:29:02,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,media,cerrado,dev,Postgres
+976,2026-05-27T17:31:35,2026-06-01T06:31:35,Funcionalidad X fallando,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,en_progreso,ops,API-Gateway
+977,2026-05-20T02:33:59,2026-05-25T00:33:59,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,soporte,Auth-Service
+978,2026-04-16T05:27:46,,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,media,en_progreso,soporte,Postgres
+979,2026-05-26T12:18:30,2026-06-01T02:18:30,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,dbteam,Postgres
+980,2026-05-18T04:17:18,2026-05-19T17:17:18,Ruta inestable,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,baja,cerrado,dbteam,API-Gateway
+981,2026-04-18T18:36:02,,Notificación no entregada,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,baja,en_progreso,soporte,Notification-Service
+982,2026-05-17T17:13:20,2026-05-23T18:13:20,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,alta,en_progreso,infra,Mobile-App
+983,2026-04-13T21:28:07,,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,ops,Auth-Service
+984,2026-05-02T13:48:31,2026-05-09T05:48:31,Certificado expirado,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,dbteam,Mobile-App
+985,2026-04-05T10:46:03,,Errores en UI,Algunos usuarios no reciben notificaciones push; se reporta en Android e iOS.,app,media,cerrado,infra,Portal
+986,2026-05-26T12:50:40,2026-05-29T20:50:40,CPU alta en servidor,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,sec,Mobile-App
+987,2026-05-27T00:10:15,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,alta,cerrado,soporte,Portal
+988,2026-05-22T15:19:20,2026-05-22T20:19:20,Deadlock en BD,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,sec,Notification-Service
+989,2026-04-09T05:14:38,,Disco lleno,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,abierto,soporte,Postgres
+990,2026-05-13T10:19:27,2026-05-13T17:19:27,Cola saturada,Sincronización con servicio externo falla intermitentemente con 502.,integration,baja,abierto,soporte,Mobile-App
+991,2026-04-17T07:49:54,2026-04-19T06:49:54,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,infra,API-Gateway
+992,2026-04-06T17:16:44,2026-04-10T05:16:44,Latencia alta,Se observan picos de latencia en la región; tiempo de respuesta aumenta hasta 5s.,network,media,en_progreso,soporte,Postgres
+993,2026-04-14T19:57:25,2026-04-18T06:57:25,Índices faltantes,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,cerrado,soporte,API-Gateway
+994,2026-04-24T06:21:43,,OOM killer activado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,media,cerrado,dev,Portal
+995,2026-04-27T03:29:07,2026-05-02T02:29:07,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,abierto,infra,API-Gateway
+996,2026-04-02T19:23:39,2026-04-09T02:23:39,Alerta de intrusión,Se detectó intento de acceso desde IPs sospechosas; bloqueos automáticos activados.,security,baja,cerrado,ops,Postgres
+997,2026-05-26T04:06:29,2026-05-27T02:06:29,Sincronización perdida,Sincronización con servicio externo falla intermitentemente con 502.,integration,alta,abierto,sec,API-Gateway
+998,2026-04-24T19:16:03,2026-04-29T08:16:03,Reinicio inesperado,Servidor muestra 95% de CPU sostenida; múltiples procesos consumen memoria.,infra,baja,cerrado,sec,Postgres
+999,2026-04-17T06:01:39,2026-04-22T10:01:39,Conexiones max alcanzadas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,alta,en_progreso,dbteam,Auth-Service
+1000,2026-04-21T15:45:11,2026-04-27T02:45:11,Timeout consultas,Consultas complejas tardan mucho y algunas fallan por timeout; revisar índices y conexiones.,db,baja,cerrado,soporte,Postgres
