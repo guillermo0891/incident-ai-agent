@@ -1,27 +1,32 @@
 # Incident-AI-Agent
 
-Agent AI para analizar tiquetes de incidentes, generar gráficos de tendencias y sugerir soluciones.
+Agent AI to analyze incident tickets, generate trend charts, and suggest solutions.
 
-Incluye:
-- Ingesta y preprocesado (CSV)
-- Modelado de temas (BERTopic + SBERT)
-- Clasificación simple de prioridad
-- Visualizaciones con Plotly
-- API con FastAPI
-- Frontend demo con Streamlit
-- CI: GitHub Actions (lint, tests, docker build)
+Includes:
 
-Instrucciones rápidas
-1. Clonar:
-   git clone <repo>
-2. Construir imagen:
-   docker build -t incident-ai-agent:latest .
-3. Ejecutar local:
-   docker run -p 8000:8000 incident-ai-agent:latest
-   Streamlit: docker run -p 8501:8501 incident-ai-agent:latest streamlit run app/streamlit_app.py
+* Ingestion and preprocessing (CSV)
+* Topic modeling (BERTopic + SBERT)
+* Simple priority classification
+* Visualizations with Plotly
+* API with FastAPI
+* Demo frontend with Streamlit
+* CI: GitHub Actions (lint, tests, docker build)
+
+Quick instructions
+
+1. Clone: git clone
+
+2. Build image: docker build -t incident-ai-agent:latest .
+
+3. Run locally: docker run -p 8000:8000 incident-ai-agent:latest
+
+Streamlit: docker run -p 8501:8501 incident-ai-agent:latest streamlit run app/streamlit_app.py
+
 4. API endpoints:
-   - GET /health
-   - POST /analyze  (multipart/form-data file=CSV)
+
+   GET /health
+   POST /analyze (multipart/form-data file=CSV)
+
 
 # Interface
 
